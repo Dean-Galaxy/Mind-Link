@@ -1,0 +1,37 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^FogContainer": "@/components/FogContainer/FogContainer.vue",
+      "^ResonanceBar": "@/components/ResonanceBar/ResonanceBar.vue",
+      "^MessageBubble": "@/components/MessageBubble/MessageBubble.vue",
+      "^InputBar": "@/components/InputBar/InputBar.vue",
+      "^SOSCard": "@/components/SOSCard/SOSCard.vue",
+      "^AwakeningModal": "@/components/AwakeningModal/AwakeningModal.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "Mind Link",
+        "navigationStyle": "custom",
+        "backgroundColor": "#FDFBF7"
+      }
+    },
+    {
+      "path": "pages/store/store",
+      "style": {
+        "navigationBarTitleText": "商店",
+        "navigationBarBackgroundColor": "#FDFBF7",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Mind Link",
+    "navigationBarBackgroundColor": "#FDFBF7",
+    "backgroundColor": "#FDFBF7"
+  }
+}
